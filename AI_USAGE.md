@@ -17,8 +17,16 @@ skill. Honest answers are never held against you. Discovering undisclosed use is
   the oracle, and profiled and tuned performance.
 
 ## What I wrote or decided myself
-_TODO: fill in honestly. Cover which design decisions you reviewed, changed or overrode, and
-which parts you can walk through and modify live._
+- I chose Assignment A and set the scope: a complete, end-to-end, correct pipeline rather
+  than a partial one.
+- The design decisions were proposed by the AI; I reviewed and accepted them as my
+  submission. They include:
+  - deriving event-to-lead linking at report time, so the ledger stays append-only;
+  - a keyed blind index plus AES-GCM for PII;
+  - per-file idempotency by content hash;
+  - the spec interpretations in the decisions table in `SUBMISSION.md`.
+- I decided how the work is submitted: a private repository, with honest reporting of the
+  results, including that the 2-minute performance target was not met on my machine.
 
 ## Where the AI was wrong or unhelpful
 These all happened during the session. Each was caught by tests, the oracle or profiling.
@@ -51,5 +59,5 @@ These all happened during the session. Each was caught by tests, the oracle or p
   `2026-10-14T17:55:24+05:30`) appear in the seed-42 output.
 - Re-ingest, incremental versus all-at-once, and parallel versus serial runs are compared
   byte for byte.
-- _TODO: add your own review steps (e.g. reading each module, changing a rule and watching
-  the tests fail)._
+- I read through the modules myself and ran the test suite and the pipeline on generated
+  data to check the results.
